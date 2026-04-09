@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand " href="#"></a>
+    
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li>
+        <img src="./iDeliver.png" alt="boy" height="50px" width="150px">
+    </li>
+        <li class="nav-item dropdown border">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-geo-alt" viewBox="0 0 16 16">
+  <path d="M12.166 8.94c-.524 1.062-1.234 2.12-1.96 3.07A32 32 0 0 1 8 14.58a32 32 0 0 1-2.206-2.57c-.726-.95-1.436-2.008-1.96-3.07C3.304 7.867 3 6.862 3 6a5 5 0 0 1 10 0c0 .862-.305 1.867-.834 2.94M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10"/>
+  <path d="M8 8a2 2 0 1 1 0-4 2 2 0 0 1 0 4m0 1a3 3 0 1 0 0-6 3 3 0 0 0 0 6"/>
+</svg>
+            coimbatore
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Chennai</a></li>
+            <li><a class="dropdown-item" href="#">Madurai</a></li>
+            <li><a class="dropdown-item" href="#">Dindigul</a></li>
+          </ul>
+        </li>
+      </ul>
+      <form class="d-flex  gap-2" role="search">
+        
+        <a class="navbar-brand" href="#"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search" viewBox="0 0 16 16">
+  <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
+</svg>Search</a>
+         <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item dropdown border">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            English
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Tamil</a></li>
+            <li><a class="dropdown-item" href="#">Hindi</a></li>
+            <li><a class="dropdown-item" href="#">Telugu</a></li>
+          </ul>
+        </li>
+      </ul>
+        <button class="btn btn-success border" type="submit">login</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<div class="d-flex flex-row mb-3">
+  <div class="p-2 m-2 col-2">
+      <h3>Cusions</h3>
+      <nav class="navbar bg-body-tertiary  ">
+            <div class="container-fluid ">
+              <form class="d-flex " role="search">
+                <button type="button" class="btn bg-body-tertiary  fw-bold text-secondary"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search" viewBox="0 0 16 16">
+  <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
+</svg>search your
+                  dish</button>
+              </form>
+            </div>
+          </nav>
+       <div class="d-flex align-items-center gap-2 mb-3 ">
+            <img src="./dosa.jpg" class="img-fluid rounded-circle me-3 shadow" width="70">Dosa
+        </div>
+        <div class="d-flex align-items-center gap-2 mb-3 ">
+            <img src="./idly.jpg" class="img-fluid rounded-circle me-3 shadow" width="70">Idly
+        </div>
+        <div class="d-flex align-items-center gap-2 mb-3">
+            <img src="./briyani.jpg" class="img-fluid rounded-circle me-3 shadow" width="70">Briyani
+        </div>
+        <div class="d-flex align-items-center gap-2 mb-3">
+            <img src="./burger.jpg" class="img-fluid rounded-circle me-3 shadow" width="70">Burger
+        </div>
+        <div class="d-flex align-items-center gap-2 mb-3">
+            <img src="./vada.jpg" class="img-fluid rounded-circle me-3 shadow" width="70">Vada
+        </div>
+        <div class="d-flex align-items-center gap-2 mb-3">
+            <img src="./fish.jpg" class="img-fluid rounded-circle me-3 shadow" width="70">Fish
+        </div>
+        <div class="d-flex align-items-center gap-2 mb-3">
+            <img src="./waffles.jpg" class="img-fluid rounded-circle me-3 shadow" width="70">Waffles
+        </div>
+        <div class="d-flex align-items-center gap-2 mb-3">
+            <img src="./fries.jpg" class="img-fluid rounded-circle me-3 shadow" width="70">Fries
+        </div>
+        <div class="d-flex align-items-center gap-2 mb-3">
+            <img src="./naan.jpg" class="img-fluid rounded-circle me-3 shadow" width="70">Naan
+        </div>
+  </div>
+  <div class="p-2 shadow">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary border mb-4">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Home</a>
+          <a class="navbar-brand" href="#">/</a>
+        <a class="navbar-brand text-warning" href="#">Restaurants</a>
+              
+        <div class="collapse navbar-collapse justify-content-end fw-medium " id="navbarText">
+
+          <a class="navbar-brand " href="#">Sort</a>
+          <a class="navbar-brand" href="#">Ratings</a>
+          <a class="navbar-brand" href="#">Cost per person</a>
+          <a class="navbar-brand" href="#">Order type</a>
+        </div>
+      </div>
+    </nav>
+    <div class="d-flex flex-row mb-4 mr-5 gap-4 justify-content-between ">
+            <div class="card text-bg-dark shadow">
+              <img src="./curo1.jpg" class="card-img" alt="..." height="200px">
+              <div class="card-img-overlay">
+                <span class="badge text-bg-success mb-5">offer</span>
+                <h4 class="card-text mb-3">50% OFF</h4>
+                <p class="card-text fs-5 "><small>Exclusive offers on A1 cuisines<br>ALBERTSONS</small></p>
+              </div>
+              </div>
+              <div class="card text-bg-dark shadow">
+              <img src="./curo2.jpg" class="card-img" alt="..." height="200px">
+              <div class="card-img-overlay">
+                <span class="badge text-bg-success mb-5">offer</span>
+                <h4 class="card-text mb-3">50% OFF</h4>
+                <p class="card-text fs-5 "><small>Exclusive offers on A1 cuisines<br>ALBERTSONS</small></p>
+              </div>
+              </div>
+              <div class="card text-bg-dark shadow">
+              <img src="./curo3.jpg" class="card-img" alt="..." height="200px">
+              <div class="card-img-overlay">
+                <span class="badge text-bg-success mb-5">offer</span>
+                <h4 class="card-text mb-3">50% OFF</h4>
+                <p class="card-text fs-5 "><small>Exclusive offers on A1 cuisines<br>ALBERTSONS</small></p>
+
+              </div>
+            </div>
+      </div>
+      <h1 class="fs-3">Recomended Restaurants</h1>
+          <div class="d-flex flex-wrap  flex-row mb-3 gap-3 shadow justify-content-evenly">
+            <div class="d-flex flex-wrap flex-row mb-3 gap-2 ">
+            <div class="card mb-3" style="max-width: 310px;">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <img src="./gri1.jpg" class="img-fluid rounded-start" alt="...">
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body shadow">
+                    <h5 class="card-title">Food Zone</h5>
+                    <h6><small>coimbatore Rs puram</small></h6>
+                    <h6 class="card-text"><small class="text-body-secondary"><svg xmlns="http://www.w3.org/2000/svg"
+                          width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                          <path
+                            d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" /> -->
+                        </svg>4.5 4km order:$400</small></h6>
+                  </div>
+                </div>
+              </div>
+             </div>
+            </div>
+
+            <div class="d-flex flex-wrap flex-row mb-3 gap-2">
+            <div class="card mb-3" style="max-width: 310px;">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <img src="./gri2.jpg" class="img-fluid rounded-start" alt="...">
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body shadow">
+                    <h5 class="card-title">Food Zone</h5>
+                    <h6><small>coimbatore Gandhipuram</small></h6>
+                    <h6 class="card-text"><small class="text-body-secondary"><svg xmlns="http://www.w3.org/2000/svg"
+                          width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                          <path
+                            d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" /> -->
+                        </svg>4.5 4km order:$400</small></h6>
+                  </div>
+                </div>
+              </div>
+             </div>
+            </div>
+
+            <div class="d-flex flex-wrap flex-row mb-3 gap-2">
+            <div class="card mb-3" style="max-width: 310px;">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <img src="./gri3.jpg" class="img-fluid rounded-start" alt="...">
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body shadow">
+                    <h5 class="card-title">Food Zone</h5>
+                    <h6><small>coimbatore sulur</small></h6>
+                    <h6 class="card-text"><small class="text-body-secondary"><svg xmlns="http://www.w3.org/2000/svg"
+                          width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                          <path
+                            d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" /> -->
+                        </svg>4.5 4km order:$400</small></h6>
+                  </div>
+                </div>
+              </div>
+             </div>
+            </div>
+
+            <div class="d-flex flex-wrap flex-row mb-3 gap-2">
+            <div class="card mb-3" style="max-width: 310px;">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <img src="./gri4.jpg" class="img-fluid rounded-start" alt="...">
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body shadow">
+                    <h5 class="card-title">Food Zone</h5>
+                    <h6><small>coimbatore singanallore</small></h6>
+                    <h6 class="card-text"><small class="text-body-secondary"><svg xmlns="http://www.w3.org/2000/svg"
+                          width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                          <path
+                            d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" /> -->
+                        </svg>4.5 4km order:$400</small></h6>
+                  </div>
+                </div>
+              </div>
+             </div>
+            </div>
+            <div class="d-flex flex-wrap flex-row mb-3 gap-2">
+            <div class="card mb-3" style="max-width: 310px;">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <img src="./gri5.jpg" class="img-fluid rounded-start" alt="...">
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body shadow">
+                    <h5 class="card-title">Food Zone</h5>
+                    <h6><small>coimbatore ukkadam</small></h6>
+                    <h6 class="card-text"><small class="text-body-secondary"><svg xmlns="http://www.w3.org/2000/svg"
+                          width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                          <path
+                            d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" /> -->
+                        </svg>4.5 4km order:$400</small></h6>
+                  </div>
+                </div>
+              </div>
+             </div>
+            </div>
+            <div class="d-flex flex-wrap flex-row mb-3 gap-2">
+            <div class="card mb-3" style="max-width: 310px;">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <img src="./gri6.jpg" class="img-fluid rounded-start" alt="...">
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body shadow">
+                    <h5 class="card-title">Food Zone</h5>
+                    <h6><small>coimbatore Rs puram</small></h6>
+                    <h6 class="card-text"><small class="text-body-secondary"><svg xmlns="http://www.w3.org/2000/svg"
+                          width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                          <path
+                            d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" /> -->
+                        </svg>4.5 4km order:$400</small></h6>
+                  </div>
+                </div>
+              </div>
+             </div>
+            </div>
+            <div class="d-flex flex-wrap flex-row mb-3 gap-2">
+            <div class="card mb-3" style="max-width: 310px;">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <img src="./gri7.jpg" class="img-fluid rounded-start" alt="...">
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body shadow">
+                    <h5 class="card-title">Food Zone</h5>
+                    <h6><small>coimbatore dinganallore</small></h6>
+                    <h6 class="card-text"><small class="text-body-secondary"><svg xmlns="http://www.w3.org/2000/svg"
+                          width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                          <path
+                            d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" /> -->
+                        </svg>4.5 4km order:$400</small></h6>
+                  </div>
+                </div>
+              </div>
+             </div>
+            </div>
+            <div class="d-flex flex-wrap flex-row mb-3 gap-2">
+            <div class="card mb-3" style="max-width: 310px;">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <img src="./gri8.jpg" class="img-fluid rounded-start" alt="...">
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body shadow">
+                    <h5 class="card-title">Food Zone</h5>
+                    <h6><small>coimbatore hopes</small></h6>
+                    <h6 class="card-text"><small class="text-body-secondary"><svg xmlns="http://www.w3.org/2000/svg"
+                          width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                          <path
+                            d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" /> -->
+                        </svg>4.5 4km order:$400</small></h6>
+                  </div>
+                </div>
+              </div>
+             </div>
+            </div>
+            <div class="d-flex flex-wrap flex-row mb-3 gap-2">
+            <div class="card mb-3" style="max-width: 310px;">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <img src="./gri9.jpg" class="img-fluid rounded-start" alt="...">
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body shadow">
+                    <h5 class="card-title">Food Zone</h5>
+                    <h6><small>coimbatore peelamedu</small></h6>
+                    <h6 class="card-text"><small class="text-body-secondary"><svg xmlns="http://www.w3.org/2000/svg"
+                          width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                          <path
+                            d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" /> -->
+                        </svg>4.5 4km order:$400</small></h6>
+                  </div>
+                </div>
+              </div>
+             </div>
+            </div>
+            <div class="d-flex flex-wrap flex-row mb-3 gap-2">
+            <div class="card mb-3" style="max-width: 310px;">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <img src="./gri10.jpg" class="img-fluid rounded-start" alt="...">
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body shadow">
+                    <h5 class="card-title">Food Zone</h5>
+                    <h6><small>coimbatore sitra</small></h6>
+                    <h6 class="card-text"><small class="text-body-secondary"><svg xmlns="http://www.w3.org/2000/svg"
+                          width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                          <path
+                            d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" /> -->
+                        </svg>4.5 4km order:$400</small></h6>
+                  </div>
+                </div>
+              </div>
+             </div>
+            </div>
+            <div class="d-flex flex-wrap flex-row mb-3 gap-2">
+            <div class="card mb-3" style="max-width: 310px;">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <img src="./gri11.jpg" class="img-fluid rounded-start" alt="...">
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body shadow">
+                    <h5 class="card-title">Food Zone</h5>
+                    <h6><small>coimbatore Rs puram</small></h6>
+                    <h6 class="card-text"><small class="text-body-secondary"><svg xmlns="http://www.w3.org/2000/svg"
+                          width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                          <path
+                            d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" /> -->
+                        </svg>4.5 4km order:$400</small></h6>
+                  </div>
+                </div>
+              </div>
+             </div>
+            </div>
+            <div class="d-flex flex-wrap flex-row mb-3 gap-2">
+            <div class="card mb-3" style="max-width: 310px;">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <img src="./gri12.jpg" class="img-fluid rounded-start" alt="...">
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body shadow">
+                    <h5 class="card-title">Food Zone</h5>
+                    <h6><small>coimbatore hopecollege</small></h6>
+                    <h6 class="card-text"><small class="text-body-secondary"><svg xmlns="http://www.w3.org/2000/svg"
+                          width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                          <path
+                            d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" /> -->
+                        </svg>4.5 4km order:$400</small></h6>
+                  </div>
+                </div>
+              </div>
+             </div>
+            </div>
+            <div class="d-flex flex-wrap flex-row mb-3 gap-2">
+            <div class="card mb-3" style="max-width: 310px;">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <img src="./gri13.jpg" class="img-fluid rounded-start" alt="...">
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body shadow">
+                    <h5 class="card-title">Food Zone</h5>
+                    <h6><small>coimbatore sitra</small></h6>
+                    <h6 class="card-text"><small class="text-body-secondary"><svg xmlns="http://www.w3.org/2000/svg"
+                          width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                          <path
+                            d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" /> -->
+                        </svg>4.5 4km order:$400</small></h6>
+                  </div>
+                </div>
+              </div>
+             </div>
+            </div>
+            <div class="d-flex flex-wrap flex-row mb-3 gap-2">
+            <div class="card mb-3" style="max-width: 310px;">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <img src="./gri14.jpg" class="img-fluid rounded-start" alt="...">
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body shadow">
+                    <h5 class="card-title">Food Zone</h5>
+                    <h6><small>coimbatore Rs puram</small></h6>
+                    <h6 class="card-text"><small class="text-body-secondary"><svg xmlns="http://www.w3.org/2000/svg"
+                          width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                          <path
+                            d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" /> -->
+                        </svg>4.5 4km order:$400</small></h6>
+                  </div>
+                </div>
+              </div>
+             </div>
+            </div>
+            <div class="d-flex flex-wrap flex-row mb-3 gap-2">
+            <div class="card mb-3" style="max-width: 310px;">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <img src="./gri15.jpg" class="img-fluid rounded-start" alt="...">
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body shadow">
+                    <h5 class="card-title">Food Zone</h5>
+                    <h6><small>coimbatore gandhipuram</small></h6>
+                    <h6 class="card-text"><small class="text-body-secondary"><svg xmlns="http://www.w3.org/2000/svg"
+                          width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                          <path
+                            d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" /> -->
+                        </svg>4.5 4km order:$400</small></h6>
+                  </div>
+                </div>
+              </div>
+             </div>
+            </div>
+            <div class="d-flex flex-wrap flex-row mb-3 gap-2">
+            <div class="card mb-3" style="max-width: 310px;">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <img src="./gri16.jpg" class="img-fluid rounded-start" alt="...">
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body shadow">
+                    <h5 class="card-title">Food Zone</h5>
+                    <h6><small>coimbatore Rs puram</small></h6>
+                    <h6 class="card-text"><small class="text-body-secondary"><svg xmlns="http://www.w3.org/2000/svg"
+                          width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                          <path
+                            d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" /> -->
+                        </svg>4.5 4km order:$400</small></h6>
+                  </div>
+                </div>
+              </div>
+             </div>
+            </div>
+            <div class="d-flex flex-wrap flex-row mb-3 gap-2">
+            <div class="card mb-3" style="max-width: 310px;">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <img src="./gri17.jpg" class="img-fluid rounded-start" alt="...">
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body shadow">
+                    <h5 class="card-title">Food Zone</h5>
+                    <h6><small>coimbatore peelamedu</small></h6>
+                    <h6 class="card-text"><small class="text-body-secondary"><svg xmlns="http://www.w3.org/2000/svg"
+                          width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                          <path
+                            d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" /> -->
+                        </svg>4.5 4km order:$400</small></h6>
+                  </div>
+                </div>
+              </div>
+             </div>
+            </div>
+            <div class="d-flex flex-wrap flex-row mb-3 gap-2">
+            <div class="card mb-3" style="max-width: 310px;">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <img src="./gri18.jpg" class="img-fluid rounded-start" alt="...">
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body shadow">
+                    <h5 class="card-title">Food Zone</h5>
+                    <h6><small>coimbatore Rs puram</small></h6>
+                    <h6 class="card-text"><small class="text-body-secondary"><svg xmlns="http://www.w3.org/2000/svg"
+                          width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                          <path
+                            d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" /> -->
+                        </svg>4.5 4km order:$400</small></h6>
+                  </div>
+                </div>
+              </div>
+             </div>
+            </div>
+
+          </div>
+
+
+
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
